@@ -1,0 +1,10 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: KaichenPower Docs
+  structure:
+    - type: space
+      key: whitepapers
+      title: Whitepapers
+      path: whitepapers
+      content:
+        directory: ./whitepapers
