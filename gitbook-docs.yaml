@@ -6,5 +6,6 @@ site:
       key: whitepapers
       title: Whitepapers
       path: whitepapers
+      default: true
       content:
         directory: ./whitepapers
